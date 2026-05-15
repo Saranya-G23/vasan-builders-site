@@ -1,0 +1,8 @@
+Array
+(
+    [name] => cxgc
+    [email] => mailtobhuvanabts@gmail.com
+    [phone] => 09361765202
+    [subject] => df
+    [message] => dgfdg
+)

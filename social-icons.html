@@ -1,0 +1,76 @@
+<!-- Place this anywhere in your HTML, preferably before </body> -->
+<!-- Social Icons Fixed Right -->
+<div class="social-float">
+  <!-- Email -->
+  <a href="mailto:vaasanbuilders2020@gmail.com" target="_blank" class="social-icon email" title="Email">
+    <i class="fa-solid fa-envelope"></i>
+  </a>
+  <!-- Instagram -->
+  <a href="https://www.instagram.com/vaasan_builders_designs/" target="_blank" class="social-icon instagram" title="Instagram">
+    <i class="fa-brands fa-instagram"></i>
+  </a>
+  <!-- Facebook -->
+  <a href="https://www.facebook.com/people/Vaasan-Builders-and-Designs/100064107519837/" target="_blank" class="social-icon facebook" title="Facebook">
+    <i class="fa-brands fa-facebook-f"></i>
+  </a>
+  <!-- YouTube -->
+  <a href="https://www.youtube.com/@VaasanBuildersandConstructions" target="_blank" class="social-icon youtube" title="YouTube">
+    <i class="fa-brands fa-youtube"></i>
+  </a>
+</div>
+
+<!-- Font Awesome CDN for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"/>
+
+<style>
+  /* Container for fixed social icons */
+  .social-float {
+    position: fixed;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 1000;
+  }
+
+  /* Common styles for all icons */
+  .social-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    color: white;
+    font-size: 24px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-decoration: none;
+  }
+
+  /* Hover effect */
+  .social-icon:hover {
+    transform: scale(1.15);
+    box-shadow: 0 6px 10px rgba(0,0,0,0.4);
+  }
+
+  /* Individual brand colors */
+ .email {
+    background-color: #ea4335; /* Gmail red */
+}
+
+.instagram {
+    background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5); /* Instagram gradient */
+}
+
+.facebook {
+    background-color: #1877f2; /* Facebook blue */
+}
+
+.youtube {
+    background-color: #ff0000; /* YouTube red */
+}
+
+</style>
